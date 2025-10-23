@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gallery of Ages — Home</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon.png" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Script -->
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Gallery of Ages</a>
+
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav id="nav-links" class="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- HERO / SLIDER -->
+    <section class="hero">
+      <div class="hero-inner container">
+        <div class="slider" id="slider" data-current="0">
+
+          <!-- Slide 1 -->
+          <div class="slide" data-index="0">
+            <img class="slide-thumb" src="img/img1.jpg" alt="Sumerian Civilization" />
+            <div class="slide-content">
+              <h1 class="slide-title">Sumerian Civilization</h1>
+              <p class="slide-desc">
+                The Sumerian Civilization was one of the world's earliest known civilizations, flourishing in southern Mesopotamia (modern-day Iraq) from around 5500 to 1800 BCE.
+              </p>
+              <a href="civilizations/sumerian.html" class="read-more">Read more</a>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="slide" data-index="1">
+            <img class="slide-thumb" src="img/img2.jpg" alt="Caral-Supe Civilization" />
+            <div class="slide-content">
+              <h1 class="slide-title">Caral-Supe Civilization</h1>
+              <p class="slide-desc">
+                The Caral-Supe Civilization, also known as Norte Chico, was the oldest known civilization in the Americas, flourishing in coastal Peru from around 3500 to 1800 BCE.
+              </p>
+              <a href="civilizations/caralsupe.html" class="read-more">Read more</a>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="slide" data-index="2">
+            <img class="slide-thumb" src="img/img3.jpg" alt="Ancient Egyptian Civilization" />
+            <div class="slide-content">
+              <h1 class="slide-title">Ancient Egyptian Civilization</h1>
+              <p class="slide-desc">
+                The Ancient Egyptian Civilization thrived along the Nile River from around 3150 BCE to 30 BCE, known for its monumental architecture, hieroglyphic writing, and centralized rule under powerful pharaohs.
+              </p>
+              <a href="civilizations/egyptian.html" class="read-more">Read more</a>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="slide" data-index="3">
+            <img class="slide-thumb" src="img/img4.jpg" alt="Indus Valley Civilization" />
+            <div class="slide-content">
+              <h1 class="slide-title">Indus Valley Civilization</h1>
+              <p class="slide-desc">
+                The Indus Valley Civilization, also known as the Harappan Civilization, thrived in present-day Pakistan and northwest India from around 3300 to 1300 BCE.
+              </p>
+              <a href="civilizations/indus.html" class="read-more">Read more</a>
+            </div>
+          </div>
+
+          <!-- Slide 5 -->
+          <div class="slide" data-index="4">
+            <img class="slide-thumb" src="img/img5.jpg" alt="Ancient Chinese Civilization" />
+            <div class="slide-content">
+              <h1 class="slide-title">Ancient Chinese Civilization</h1>
+              <p class="slide-desc">
+                The Ancient Chinese Civilization emerged around 2100 BCE with the Xia Dynasty and flourished through successive dynasties like Shang and Zhou.
+              </p>
+              <a href="civilizations/chinese.html" class="read-more">Read more</a>
+            </div>
+          </div>
+
+          <!-- Slide 6 -->
+          <div class="slide" data-index="5">
+            <img class="slide-thumb" src="img/img6.jpg" alt="Ancient Israeli Civilization" />
+            <div class="slide-content">
+              <h1 class="slide-title">Ancient Israeli Civilization</h1>
+              <p class="slide-desc">
+                The Ancient Israeli Civilization emerged in the hill country of Canaan during the late second millennium BCE and developed into the Kingdoms of Israel and Judah.
+              </p>
+              <a href="civilizations/israeli.html" class="read-more">Read more</a>
+            </div>
+          </div>
+
+          <!-- Slide 7 -->
+          <div class="slide" data-index="6">
+            <img class="slide-thumb" src="img/img7.jpg" alt="Olmec Civilization" />
+            <div class="slide-content">
+              <h1 class="slide-title">Olmec Civilization</h1>
+              <p class="slide-desc">
+                The Olmec Civilization, flourishing in Mesoamerica from around 1200 to 400 BCE, is considered the first major civilization in Mexico.
+              </p>
+              <a href="civilizations/olmec.html" class="read-more">Read more</a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Navigation buttons -->
+        <div class="hero-controls">
+          <button id="prevBtn" class="btn nav-btn" aria-label="Previous slide">Prev</button>
+          <button id="nextBtn" class="btn nav-btn" aria-label="Next slide">Next</button>
+        </div>
+
+        <!-- Background -->
+        <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Gallery of Ages. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
